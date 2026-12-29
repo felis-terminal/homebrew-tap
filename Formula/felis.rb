@@ -1,8 +1,8 @@
 class Felis < Formula
   desc "Terminal for your toolkit, not an environment"
   homepage "https://github.com/felis-terminal/felis"
-  url "https://github.com/felis-terminal/felis/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "d80aa041c87226b2d9084406da163e5ae855e9130562f250d2875062a6533dee"
+  url "https://github.com/felis-terminal/felis/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "664519a196e46b1a54fc49f65fa8996edb8cb23ce4e0279477970282a07bc639"
   license "Apache-2.0"
   head "https://github.com/felis-terminal/felis.git", branch: "main"
 
