@@ -7,9 +7,9 @@ class Felis < Formula
   head "https://github.com/felis-terminal/felis.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/felis-terminal/homebrew-tap/releases/download/felis-0.5.1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3b7a0b5f873e22b5eb8bf18c46ff7a66a22913cd2ab38abcb8fb991c133b1ed6"
-    sha256 cellar: :any,                 x86_64_linux:  "adadd6ac0cba4dcae9b68f6fde9f180e2693ed0a4dc02715ef937259c36b1bce"
+    root_url "https://github.com/felis-terminal/homebrew-tap/releases/download/felis-0.6.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "068759956c35ef4e7b42b88b0d3d0b443ed7029e1038764763b30c5a4b84717b"
+    sha256 cellar: :any,                 x86_64_linux:  "ecb32c15115bfcb5927326153781b2719714c07bbfe78b4fa0598c3ff4ccca3b"
   end
 
   depends_on "rust" => :build
