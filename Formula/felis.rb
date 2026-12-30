@@ -32,7 +32,11 @@ class Felis < Formula
     # dlopen resolves against the executable's RUNPATH, not the loader's default path.
     ENV.append "RUSTFLAGS", "-C link-arg=-Wl,-rpath,#{HOMEBREW_PREFIX}/lib" if OS.linux?
 
-    root = OS.mac? ? buildpath/"stage" : libexec
+    root = if OS.mac?
+      buildpath/"stage"
+    else
+      libexec
+    end
     system "cargo", "install", *std_cargo_args(root:, path: "crates/felis-cli")
     system "cargo", "install", *std_cargo_args(root:, path: "crates/felis-daemon")
     client_features = OS.linux? ? %w[--features wayland-clipboard] : []
